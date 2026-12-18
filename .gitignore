@@ -1,0 +1,5 @@
+materials/
+tmp/
+.ipynb_checkpoints/
+.ruff_cache/
+.DS_Store
